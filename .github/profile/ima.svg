@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="104" viewBox="0 0 400 104" role="img" aria-labelledby="title">
+  <title id="title">IMA</title>
+  <style>
+    @media (max-width: 299px) {
+      .title { transform: translate(-29px,-11.44px) scale(1.22); }
+      .mark { transform: translate(10px,20px); }
+      .arrow { transform: translateX(3px); }
+    }
+  </style>
+  <defs>
+    <linearGradient id="background" x2="1" y2=".24">
+      <stop stop-color="#2d1f4d"/><stop offset=".55" stop-color="#111423"/><stop offset="1" stop-color="#372363"/>
+    </linearGradient>
+    <linearGradient id="light" x1=".09" y1="0" x2=".82" y2="1">
+      <stop stop-color="#f6d8ff"/><stop offset="1" stop-color="#bb7bff"/>
+    </linearGradient>
+    <linearGradient id="threads" x2="1" y2=".24">
+      <stop stop-color="#6434eb" stop-opacity="0"/><stop offset=".24" stop-color="#6434eb" stop-opacity=".04"/>
+      <stop offset=".43" stop-color="#bb7bff" stop-opacity=".56"/><stop offset=".67" stop-color="#bb7bff" stop-opacity=".07"/><stop offset="1" stop-color="#bb7bff" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="frame"><rect x=".5" y=".5" width="399" height="103" rx="17"/></clipPath>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path d="M0 0H400V104H0Z" fill="url(#background)"/>
+    <path d="M220 -3 C286 32 269 80 401 117M224 -3 C288 32 274 80 403 117M228 -3 C290 32 279 80 405 117M232 -3 C292 32 284 80 407 117M236 -3 C294 32 289 80 409 117M240 -3 C296 32 294 80 411 117M244 -3 C298 32 299 80 413 117M248 -3 C300 32 304 80 415 117M252 -3 C302 32 309 80 417 117M256 -3 C304 32 314 80 419 117M260 -3 C306 32 319 80 421 117M264 -3 C308 32 324 80 423 117M268 -3 C310 32 329 80 425 117M272 -3 C312 32 334 80 427 117M276 -3 C314 32 339 80 429 117M280 -3 C316 32 344 80 431 117M284 -3 C318 32 349 80 433 117M288 -3 C320 32 354 80 435 117M292 -3 C322 32 359 80 437 117M296 -3 C324 32 364 80 439 117M300 -3 C326 32 369 80 441 117M304 -3 C328 32 374 80 443 117M308 -3 C330 32 379 80 445 117M312 -3 C332 32 384 80 447 117M316 -3 C334 32 389 80 449 117M320 -3 C336 32 394 80 451 117M324 -3 C338 32 399 80 453 117M328 -3 C340 32 404 80 455 117M332 -3 C342 32 409 80 457 117M336 -3 C344 32 414 80 459 117M340 -3 C346 32 419 80 461 117M344 -3 C348 32 424 80 463 117" fill="none" stroke="url(#threads)" stroke-width="1.1"/>
+  </g>
+  <rect x=".6" y=".6" width="398.8" height="102.8" rx="17" stroke="#bb7bff" stroke-opacity=".44" stroke-width="1.2" fill="none"/>
+  <g class="mark" transform="translate(15 20)">
+  <g stroke="url(#light)" stroke-width="3.15" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <ellipse cx="32" cy="32" rx="11" ry="22" transform="rotate(45 32 32)"/>
+    <ellipse cx="32" cy="32" rx="11" ry="22" transform="rotate(-45 32 32)"/>
+    <circle cx="32" cy="32" r="3.5" stroke="none" fill="#eee7ff"/>
+  </g>
+  </g>
+  <g class="title"><path fill="#fbfaff" d="M91 62.4V42.5H94.8V62.4ZM97.7 62.4V42.5H102.3L108.4 54.9L114.4 42.5H119V62.4H115.1V49L109.9 59.6H106.8L101.5 49V62.4ZM120.5 62.4 127.8 42.5H132.2L139.5 62.4H135.4L130 46.8L124.6 62.4ZM123.8 57.9 124.8 54.9H134.9L135.9 57.9Z"/></g>
+  <path class="arrow" d="M354 61l18-18m-17 0h17v17" stroke="#f6d8ff" fill="none" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
